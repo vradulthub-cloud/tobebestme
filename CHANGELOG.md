@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.7.0 (unreleased)
+## 1.7.0 (2026-12-17)
 
 A new look for the desktop pane, called Meridian. The terminal is unchanged, and nothing was added or removed: every figure, word and button is where it was.
 
@@ -12,7 +12,11 @@ A new look for the desktop pane, called Meridian. The terminal is unchanged, and
 - **Drawings take the app's own ink and font.** Their text is set in the app's interface font and their neutral marks are the pane's text color, so they match the words around them in a dark or a light pane.
 - **A new icon,** one runway with the meridian on it.
 
-## 1.6.0 (unreleased)
+**Fixes**
+- **The status tool works on newer Claude Code.** Claude Code 2.1.347 refused its answer ("expected string, received object"), so Claude could not ask ToBeBestMe where your limits stand. The answer is now text: the report's words, then the same figures as data, so a waiting chat's question and each limit's figures still reach Claude.
+- **"Today" no longer runs into the day before it** under the week on a narrow pane. The word is shown only where its column holds it with its button's padding, and the weekday stands in where it does not.
+
+## 1.6.0 (2026-11-04)
 
 A pre-launch review of the whole mod. Everything here is a fix or a clearer word; nothing new to learn.
 

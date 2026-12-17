@@ -2703,8 +2703,10 @@ function heroCalendar(k, d, h, act, say) {
     const frac = (x.endMs - x.startMs) / span
     const room = frac * W
     const isPicked = x.key === d.view.day
-    // "Today" where its column holds it (a quiet button is just its word, a picked one has padding), the weekday where it does not
-    const label = x.isToday && room >= (isPicked ? 56 : 42) ? 'Today' : x.short
+    // "Today" where its column holds it, the weekday where it does not. Room is counted for the word at its
+    // widest (a semibold footnote in a wide face such as Inter is about 40px) plus the button's own padding:
+    // a quiet button has a little either side, a picked one a full button's worth
+    const label = x.isToday && room >= (isPicked ? 68 : 52) ? 'Today' : x.short
     const kid =
       room < 34 ? []
       : x.total > 0 ? [k.button('day-' + x.key, label, () => act.setView({ day: isPicked ? '' : x.key }), { name: isPicked ? 'Show the whole week, not only ' + new Date(dayKeyMs(x.key)).toLocaleDateString([], { weekday: 'long' }) : 'Show ' + (x.isToday ? 'today' : new Date(dayKeyMs(x.key)).toLocaleDateString([], { weekday: 'long' })) + '’s work', ...(isPicked && room >= 60 ? {} : { plain: true, dimColor: isPicked || x.isToday ? undefined : true }) })]

@@ -3925,7 +3925,11 @@ export function register(on, options) {
     await refresh($)
     const d = await gather($)
     const r = statusReport(d, typeof e.topic === 'string' ? e.topic : 'all')
-    return { result: r.data, text: r.text }
+    // a registered tool's result is what Claude reads, and Claude Code takes it as text (2.1.347 refuses
+    // an object with "expected string, received object"): the report's words, then the same figures as
+    // JSON, so the fields a sentence leaves out (a waiting chat's question, each limit's figures) still arrive
+    const result = r.text + '\n\nAs data:\n' + JSON.stringify(r.data)
+    return { result, text: r.text }
   }).catch(async () => ({ deny: 'ToBeBestMe could not read its figures just now.' }))
   // Loosens only what would have asked (the person's rules, mode and earlier hooks keep their word); the waiting topic names other projects' chats, so it still asks.
   on('tool.check', { tool: 'mcp__tobebestme__status' }, async ($, e, next) => {

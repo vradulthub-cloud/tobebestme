@@ -10,9 +10,9 @@ claude plugin test .
 node --test tests/scan.test.mjs
 ```
 
-`claude plugin test .` is the test kit, which presses every button on every tab. It is one file, `tests/tobebestme.test.ts`, and takes a minute or two. `tests/scan.test.mjs` runs the shell and awk programs that read Claude Code's records on a small transcript and holds them to the JavaScript reader; CI runs it on Linux and macOS. When you add a test to the kit, wait for what you expect with `until()`, not a fixed sleep. CI (`.github/workflows/ci.yml`) also parses every script and, on `main`, checks the release manifest. To type-check, run `tsc -p .`: it covers `hooks/` and `types/` only. The tests are checked by `claude plugin test` itself, and `tsconfig.json` extends `.claude-plugin/types/tsconfig.json`, a file Claude Code lays down the first time it loads the mod (git ignores it), so `tsc` works once you have loaded the mod in Claude Code.
+`claude plugin test .` is the test kit, which presses every button on every tab. It is one file, `tests/tobebestme.test.ts`, and takes a minute or two. `tests/scan.test.mjs` runs the shell and awk programs that read Claude Code's records on a small transcript and holds them to the JavaScript reader; CI runs it on Linux and macOS. When you add a test to the kit, wait for what you expect with `until()`, not a fixed sleep. CI (`.github/workflows/ci.yml`) also parses every script, runs the desktop end-to-end checks below (every view drawn in Chromium, with Inter standing in for the app's font) and, on `main`, checks the release manifest. To type-check, run `tsc -p .`: it covers `hooks/` and `types/` only. The tests are checked by `claude plugin test` itself, and `tsconfig.json` extends `.claude-plugin/types/tsconfig.json`, a file Claude Code lays down the first time it loads the mod (git ignores it), so `tsc` works once you have loaded the mod in Claude Code.
 
-The end-to-end checks are optional locally, and worth running when you change how something is drawn:
+The end-to-end checks are worth running locally when you change how something is drawn (CI runs the desktop ones, not the terminal or live ones):
 
 ```bash
 cd e2e && npm ci && npx playwright install chromium && npm test

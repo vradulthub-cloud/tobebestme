@@ -60,3 +60,34 @@ jobs:
         run: |
           claude plugin test --help >/dev/null 2>&1 || { echo "::error::Claude Code $(claude --version) has no 'plugin test' command, so the test kit did not run. A check that did not run is not a pass."; exit 1; }
           claude plugin test .
+  drawings:
+    # every view drawn in Chromium at phone, tablet and desktop widths, in dark and light, and held to the
+    # design rules: nothing cut off or drawn over, nothing under 11px, AA contrast, names on every control.
+    # The terminal and live checks start real Claude Code sessions, so they stay on a person's computer.
+    name: Pane drawings (desktop end-to-end)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - name: Install the Claude Code version the mod was verified on
+        run: |
+          version=$(sed -n 's/^\/\/ Verified against Claude Code \([0-9][0-9.]*\).*/\1/p' hooks/register.js)
+          npm install --global "@anthropic-ai/claude-code@$version"
+      - name: A sans-serif face as wide as the app's, so a word that fits here fits there
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter
+          mkdir -p ~/.config/fontconfig
+          printf '%s\n' '<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd"><fontconfig>' \
+            '<alias><family>sans-serif</family><prefer><family>Inter</family></prefer></alias>' \
+            '<alias><family>system-ui</family><prefer><family>Inter</family></prefer></alias></fontconfig>' > ~/.config/fontconfig/fonts.conf
+          fc-match sans-serif
+      - name: Install the checks and Chromium
+        working-directory: e2e
+        run: npm ci && npx playwright install --with-deps chromium
+      - name: Draw every view and check it
+        working-directory: e2e
+        run: npx playwright test --project=desktop --trace off
