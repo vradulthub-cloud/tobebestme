@@ -28,15 +28,15 @@ Short form for a bio line: "Free, open-source mod that runs inside Claude Code: 
 ## Images and video, at a glance
 
 From `site/img/` (the same sample data, cropped for the web):
-- `week-v6.png`: the week drawing. Bars by project, line of use, dashed run-out, hatched hours without Claude.
-- `now-v6.png` and `needs-v6.png`: the lead card and the list of chats waiting.
-- `band-v6.png`: the line above the prompt.
-- `pane-v6.png`: the whole pane beside a chat.
-- `savings.png`, `standout-v6.png`: a saving drawn as before and after.
-- `workflows-v6.png`, `workflows-savings-v6.png`: a run, and what it cost against what it could have cost.
-- `skills-v6.png`, `fix-v6.png`: the skills check-up, and a fix shown as now and after.
+- `week-v7.png`: the week drawing. Bars by project, line of use, dashed run-out, hatched hours without Claude.
+- `now-v7.png` and `needs-v7.png`: the lead card and the list of chats waiting.
+- `band-v7.png`: the line above the prompt.
+- `pane-v7.png`: the whole pane beside a chat.
+- `savings.png`, `standout-v7.png`: a saving drawn as before and after.
+- `workflows-v7.png`, `workflows-savings-v7.png`: a run, and what it cost against what it could have cost.
+- `skills-v7.png`, `fix-v7.png`: the skills check-up, and a fix shown as now and after.
 - `overview-v7.mp4` (poster `overview-poster-v7.png`, captions `overview-v7.vtt`): the 88-second tour.
-- `social-card-v6.png`: the landing page's link preview (the same picture as `launch/out/social-card.png`, the repository's social preview).
+- `social-card-v7.png`: the landing page's link preview (the same picture as `launch/out/social-card.png`, the repository's social preview).
 
 From `launch/out/`:
 - `launch-hero.png`: single image for X, Bluesky, LinkedIn.
@@ -61,13 +61,13 @@ ToBeBestMe is a mod that runs inside Claude Code: a pane that shows it on Monday
 A Claude Code chat can ask for permission and sit there for an hour while you work in another project.
 
 ToBeBestMe is a mod that runs inside Claude Code, so everything waiting on you shows up in one place, with a chime the moment it starts.
-[site/img/now-v6.png]
+[site/img/now-v7.png]
 
 **Hook C, the quiet burn**
 One workflow. Hundreds of agents. You find out what it cost after the fact.
 
 ToBeBestMe is a mod that runs inside Claude Code. It shows what each run cost, what you'd have saved, and draws the two side by side.
-[site/img/workflows-savings-v6.png]
+[site/img/workflows-savings-v7.png]
 
 ### The thread
 
@@ -77,7 +77,7 @@ ToBeBestMe is a mod that runs inside Claude Code. It shows what each run cost, w
 ToBeBestMe is a free, open-source mod that runs inside Claude Code itself. Not a separate app, site or account: it changes Claude Code's own interface, with a pane beside the chat, a line above the prompt, a tool Claude answers from, and a lobby on your phone. No server, no sign-up, no API key. It runs on your computer.
 
 The point: you always know where things stand, without leaving the chat.
-[site/img/pane-v6.png]
+[site/img/pane-v7.png]
 
 **3/**
 Your weekly limit, drawn as one week. Every day is a bar stacked by project. A dashed line carries your pace forward:
@@ -85,27 +85,27 @@ Your weekly limit, drawn as one week. Every day is a bar stacked by project. A d
 "At this pace it runs out Sat 5:21 AM, about 33 hours before it resets."
 
 The hatched stretch is the stretch of about 33 hours with no Claude. You see it days ahead, while you can still change something.
-[site/img/week-v6.png or carousel/02.png]
+[site/img/week-v7.png or carousel/02.png]
 
 **4/**
 Every chat waiting on you, across every project, most urgent first. A permission prompt, a question, a plan to approve.
 
 The moment one starts waiting you get a chime and a notification. Not the hour after.
-[site/img/needs-v6.png]
+[site/img/needs-v7.png]
 
 **5/**
 Your pull requests that need you, in the same list: checks failing, changes requested, review requested, ready to merge. It reads them with the GitHub CLI you already have.
 
 No tab to open. No "did CI go red?"
-[site/img/needs-v6.png, PR rows]
+[site/img/needs-v7.png, PR rows]
 
 **6/**
 Workflows: what each run cost, and what it would have cost with a cheaper model on the easy stages. Drawn as before and after, so you see the difference instead of reading about it.
-[site/img/workflows-savings-v6.png]
+[site/img/workflows-savings-v7.png]
 
 **7/**
 Skills too. It checks whether Claude can even see yours, and fixes are made in the pane: the old text and the new one side by side, written only when you press Save change.
-[site/img/fix-v6.png]
+[site/img/fix-v7.png]
 
 **8/**
 You can also just ask. "Where do my limits stand?" Claude answers from a read-only status tool, in the chat you're already in.
@@ -285,7 +285,7 @@ Submit through the list's own issue form: https://github.com/hesreallyhim/awesom
 ## Alt text
 
 - **launch-hero.png:** "A mod inside Claude Code. Know where things stand." above the ToBeBestMe pane: the weekly limit at 82% drawn as a week, with a bar for each day stacked by project, a line of use, a dashed line to a run-out on Saturday at 5:21 AM, then a hatched stretch to the Sunday reset.
-- **social-card.png and social-card-v6.png:** "A mod inside Claude Code. Know where things stand." with the line "Not a separate app, service or account. No server, no sign-up, no API key." beside the week drawing: a bar for each day stacked by six projects, an orange line of use, a dashed line to the run-out and a hatched stretch reading about 33 hours without Claude. Marked as sample data.
+- **social-card.png and social-card-v7.png:** "A mod inside Claude Code. Know where things stand." with the line "Not a separate app, service or account. No server, no sign-up, no API key." beside the week drawing: a bar for each day stacked by six projects, an amber line of use, a dashed line to the run-out and a hatched stretch reading about 33 hours without Claude. Marked as sample data.
 - **carousel/01.png:** See where your week went. A bar for each day, stacked by six projects, the line of use, and a dashed line to where your pace runs out.
 - **carousel/02.png:** Know before you run out. A weekly limit at 82% with two days to go, forecast to run out Saturday at 5:21 AM, with a hatched stretch for the roughly 33 hours without Claude.
 - **carousel/03.png:** The chat that needs you most, first. A lead card for Release, which needs permission to run npm publish, then four more waiting chats, including Checkout redesign with Ship it, Hold off and Reply buttons.
@@ -293,15 +293,15 @@ Submit through the list's own issue form: https://github.com/hesreallyhim/awesom
 - **carousel/05.png:** Know what a change would save. Two bars, the week as run (about 124%) and with half the Opus work on Sonnet (about 114%), with about 10 points back; the run-out moves from Saturday 5:21 AM to Saturday 1:15 PM.
 - **carousel/06.png:** Fix it in the pane, not the chat. A new description for the notes skill, shown as now (none) and after, with Save change and Cancel buttons.
 - **carousel/07.png:** Free, open source, one line to install, with the install command and four facts: every project at once, keyboard first, tested where it draws (every button pressed, every view checked), MIT licensed (free to use and change).
-- **site/img/week-v6.png:** The weekly limit at 82% drawn as one week: a stacked bar per day, an orange line of use, a dashed projection to a run-out on Saturday at 5:21 AM, and a hatched stretch for about 33 hours without Claude before the Sunday 2:00 PM reset.
-- **site/img/now-v6.png:** The lead card for the chat that needs you most, with the permission it is waiting on and the buttons to answer it.
-- **site/img/needs-v6.png:** The Needs you list: waiting chats from several projects, most urgent first, each with its reply buttons, and pull requests that need review or have failing checks.
-- **site/img/band-v6.png:** The line above the prompt: a headline of what needs you, then small meters for context and each weekly limit.
-- **site/img/pane-v6.png:** The ToBeBestMe pane open beside a Claude Code chat.
-- **site/img/savings.png and standout-v6.png:** Two bars, the week as run and the week with half the Opus work on Sonnet, with the points given back.
-- **site/img/workflows-v6.png:** A running workflow with its stages, each agent, its model and cost, and the controls beside them.
-- **site/img/workflows-savings-v6.png:** Workflow cost as run against with the ideas applied, with what each idea would have saved.
-- **site/img/skills-v6.png:** The Skills tab: the skill listing at 95% of its room, with three ways to make room.
-- **site/img/fix-v6.png:** A skill's description shown as now and after, with Save change and Cancel.
+- **site/img/week-v7.png:** The weekly limit at 82% drawn as one week: a stacked bar per day, an amber line of use, a dashed projection to a run-out on Saturday at 5:21 AM, and a hatched stretch for about 33 hours without Claude before the Sunday 2:00 PM reset.
+- **site/img/now-v7.png:** The lead card for the chat that needs you most, with the permission it is waiting on and the buttons to answer it.
+- **site/img/needs-v7.png:** The Needs you list: waiting chats from several projects, most urgent first, each with its reply buttons, and pull requests that need review or have failing checks.
+- **site/img/band-v7.png:** The line above the prompt: a headline of what needs you, then small meters for context and each weekly limit.
+- **site/img/pane-v7.png:** The ToBeBestMe pane open beside a Claude Code chat.
+- **site/img/savings.png and standout-v7.png:** Two bars, the week as run and the week with half the Opus work on Sonnet, with the points given back.
+- **site/img/workflows-v7.png:** A running workflow with its stages, each agent, its model and cost, and the controls beside them.
+- **site/img/workflows-savings-v7.png:** Workflow cost as run against with the ideas applied, with what each idea would have saved.
+- **site/img/skills-v7.png:** The Skills tab: the skill listing at 95% of its room, with three ways to make room.
+- **site/img/fix-v7.png:** A skill's description shown as now and after, with Save change and Cancel.
 - **demo.mp4 and demo.gif:** Three views of the real pane: the week drawing, Wednesday pressed, then the storefront project picked out across the week.
 - **overview-v7.mp4:** An 88-second tour of the pane on sample data: the Saturday limit message, a caption saying ToBeBestMe is a mod that runs inside Claude Code itself, the week by project, the run-out forecast, the lead card, the line above the prompt, then the install command. Captions are in `overview-v7.vtt`.

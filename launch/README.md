@@ -13,7 +13,7 @@ Everything for launch day. It belongs on the `site` branch, not `main`, so insta
 Five things only you can do:
 
 - [ ] **Deploy the landing page.** `site/` goes to https://tobebestme.vercel.app (see `site/README.md`); run `node site/tools/hash-csp.mjs --check` first.
-- [ ] **Upload the social preview.** Use `launch/out/social-card.png` (the same picture as `site/img/social-card-v6.png`) under Settings › General › Social preview. GitHub has no API for this.
+- [ ] **Upload the social preview.** Use `launch/out/social-card.png` (the same picture as `site/img/social-card-v7.png`) under Settings › General › Social preview. GitHub has no API for this.
 - [ ] **Update the repository description.** `gh repo edit --description "A mod that runs inside Claude Code itself, not a separate app: what waits for you, your week's limits and what workflows cost. Independent; not made by Anthropic."` (the wording of the plugin.json description).
 - [ ] **Retitle the v1.5.0 release** next to its release-notes edit: use a title that leads with "a mod that runs inside Claude Code" and does not say "Never leave Claude".
 - [ ] **Post each piece yourself,** in the order of your own plan. Never ask anyone to upvote.
@@ -31,7 +31,7 @@ node site/tools/shots.mjs               # site/img: pane, week, now, needs, savi
 node launch/shots.mjs                   # launch/shots: hero, frames, needs, now, standout, band, fix
 node launch/build.mjs && sh launch/make-demo.sh
 node launch/readme-shots.mjs "$M/assets"   # the README's pictures and its demo GIF, written straight into main's assets folder
-cp launch/out/social-card.png site/img/social-card-v6.png   # if the card changed, save it under the next version (social-card-v7.png) and update index.html
+cp launch/out/social-card.png site/img/social-card-v7.png   # if the card changed, save it under the next version (social-card-v7.png) and update index.html
 # the videos (long: about 20 minutes for all eight); add names to render some
 export PLAYWRIGHT_CORE="file://$M/e2e/node_modules/playwright-core/index.mjs"
 node launch/video/render.mjs --web      # writes launch/out/video: .mp4, -web.mp4, .srt, .vtt, -poster.png

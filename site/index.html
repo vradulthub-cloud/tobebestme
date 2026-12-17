@@ -34,9 +34,9 @@
   --bg: #07080B; --surface: #0E1014; --raised: #14171C; --inset: #1C2027;
   --line: rgba(255,255,255,.08); --line-2: rgba(255,255,255,.16);
   --fg: #F4F5F7; --fg-2: #A9AEBA; --fg-3: #8E93A0;
-  --amber: #FFB020; --amber-text: #FFB340; --amber-dim: rgba(255,159,10,.30); --on-amber: #1A1100;
-  --link: #7DB8FF; --ok: #3DDC84; --bad: #FF5A4F; --idle: #9A9AA3;
-  --p1: #BF5AF2; --p2: #64D2FF; --p3: #00C7BE; --p4: #6E6CF0; --p5: #C4A272; --p6: #7C8DB5;
+  --amber: #F2A93B; --amber-text: #F2A93B; --amber-dim: rgba(242,169,59,.30); --on-amber: #1A1100;
+  --link: #7DB8FF; --ok: #3FBF6A; --bad: #FF5A4F; --idle: #9A9AA3;
+  --p1: #0A8D83; --p2: #EF45A0; --p3: #979915; --p4: #A336AE; --p5: #594EE6; --p6: #3896F0;
   --track: rgba(255,255,255,.10); --past: rgba(255,255,255,.62);
   --font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
@@ -111,7 +111,7 @@ h3 { font-size: 1.25rem; line-height: 1.25; letter-spacing: -.01em; font-weight:
 .hero { position: relative; padding-block: clamp(32px, 4.5vw, 72px) clamp(48px, 7vw, 96px); overflow: hidden; isolation: isolate; }
 .aurora { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
 .aurora::before, .aurora::after { content: ""; position: absolute; width: 90vw; max-width: 1400px; aspect-ratio: 1; border-radius: 50%; will-change: transform; }
-.aurora::before { left: -25%; top: -45%; background: radial-gradient(closest-side, rgba(255,159,10,.20), transparent); animation: drift1 24s ease-in-out infinite alternate; }
+.aurora::before { left: -25%; top: -45%; background: radial-gradient(closest-side, rgba(242,169,59,.20), transparent); animation: drift1 24s ease-in-out infinite alternate; }
 .aurora::after { right: -30%; top: -30%; background: radial-gradient(closest-side, rgba(110,108,240,.26), transparent); animation: drift2 30s ease-in-out infinite alternate; }
 .aurora i { position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.14) 1px, transparent 1.4px); background-size: 28px 28px; -webkit-mask-image: radial-gradient(ellipse at 50% 20%, #000, transparent 70%); mask-image: radial-gradient(ellipse at 50% 20%, #000, transparent 70%); }
 @keyframes drift1 { to { transform: translate(14vw, 8vw) scale(1.12); } }
@@ -124,7 +124,7 @@ h3 { font-size: 1.25rem; line-height: 1.25; letter-spacing: -.01em; font-weight:
 .pain li { font-size: .9375rem; color: var(--fg-2); border: 1px solid var(--line-2); border-radius: 980px; padding: 6px 14px; background: rgba(255,255,255,.03); }
 .pain li b { color: var(--amber-text); font-weight: 600; }
 .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; }
-.cmd { position: relative; display: flex; align-items: center; gap: 14px; max-width: 100%; padding: 8px 8px 8px 20px; border-radius: 18px; background: rgba(20,23,28,.9); border: 1px solid var(--line-2); color: var(--fg); cursor: pointer; text-align: left; transition: border-color .25s, box-shadow .25s, transform .2s var(--ease); box-shadow: 0 20px 60px -30px rgba(255,159,10,.5); }
+.cmd { position: relative; display: flex; align-items: center; gap: 14px; max-width: 100%; padding: 8px 8px 8px 20px; border-radius: 18px; background: rgba(20,23,28,.9); border: 1px solid var(--line-2); color: var(--fg); cursor: pointer; text-align: left; transition: border-color .25s, box-shadow .25s, transform .2s var(--ease); box-shadow: 0 20px 60px -30px rgba(242,169,59,.5); }
 .cmd:hover { border-color: rgba(255,176,32,.6); }
 .cmd:active { transform: scale(.985); }
 .cmd code { font-size: .9375rem; line-height: 1.45; min-width: 0; overflow-wrap: anywhere; }
@@ -133,7 +133,7 @@ h3 { font-size: 1.25rem; line-height: 1.25; letter-spacing: -.01em; font-weight:
 .cmd .act { flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 20px; border-radius: 12px; background: var(--amber); color: var(--on-amber); font-weight: 650; font-size: 1rem; transition: background .25s; }
 .cmd .act svg { width: 18px; height: 18px; }
 .cmd .ok-i { display: none; }
-.cmd.done { border-color: var(--ok); box-shadow: 0 0 0 4px rgba(61,220,132,.16), 0 20px 60px -30px rgba(61,220,132,.6); }
+.cmd.done { border-color: var(--ok); box-shadow: 0 0 0 4px rgba(63,191,106,.16), 0 20px 60px -30px rgba(63,191,106,.6); }
 .cmd.done .act { background: var(--ok); }
 .cmd.done .cp-i { display: none; }
 .cmd.done .ok-i { display: block; }
@@ -144,9 +144,9 @@ h3 { font-size: 1.25rem; line-height: 1.25; letter-spacing: -.01em; font-weight:
 @media (max-width: 560px) { .cmd { flex-direction: column; align-items: stretch; padding: 16px 14px 14px; gap: 12px; width: 100%; } .cmd .act { justify-content: center; } .burst { right: 50%; top: auto; bottom: 30px; } .cta .btn { width: 100%; } }
 
 .stage { margin-top: clamp(36px, 5vw, 64px); }
-.inst { position: relative; border-radius: 28px; padding: clamp(18px, 3.2vw, 44px); display: grid; gap: clamp(16px, 2.4vw, 28px); background: linear-gradient(180deg, rgba(24,27,33,.92), rgba(14,16,20,.92)); border: 1px solid var(--line-2); box-shadow: 0 80px 160px -80px rgba(255,159,10,.35), inset 0 1px 0 rgba(255,255,255,.07); }
+.inst { position: relative; border-radius: 28px; padding: clamp(18px, 3.2vw, 44px); display: grid; gap: clamp(16px, 2.4vw, 28px); background: linear-gradient(180deg, rgba(24,27,33,.92), rgba(14,16,20,.92)); border: 1px solid var(--line-2); box-shadow: 0 80px 160px -80px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.07); }
 .inst-top { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 36px; }
-.inst-pct { font-size: clamp(3.5rem, 7vw + .5rem, 7rem); line-height: .95; font-weight: 750; letter-spacing: -.045em; background: linear-gradient(100deg, #FFD27A, #FFB020 60%, #FF7A00); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 0 28px rgba(255,159,10,.3)); }
+.inst-pct { font-size: clamp(3.5rem, 7vw + .5rem, 7rem); line-height: .95; font-weight: 750; letter-spacing: -.045em; color: var(--amber-text); }
 .inst-pct small { font-size: 1.0625rem; letter-spacing: 0; font-weight: 500; -webkit-text-fill-color: var(--fg-2); margin-left: 10px; }
 .inst-run { display: grid; gap: 2px; padding-bottom: 6px; }
 .inst-run b { font-size: clamp(1.375rem, 2.2vw + .4rem, 2.25rem); letter-spacing: -.02em; color: var(--amber-text); line-height: 1.1; }
@@ -172,10 +172,10 @@ h3 { font-size: 1.25rem; line-height: 1.25; letter-spacing: -.01em; font-weight:
 .wk-vl { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--line); }
 .wk-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .wk-now { position: absolute; top: -8px; bottom: -30px; width: 2px; background: var(--fg); transform: translateX(-1px); border-radius: 1px; }
-.wk-dry { position: absolute; top: 0; bottom: 0; right: 0; border-left: 1px dashed var(--amber); background: repeating-linear-gradient(135deg, rgba(255,159,10,.4) 0 2px, transparent 2px 9px); display: grid; place-items: end center; padding-bottom: 14px; }
+.wk-dry { position: absolute; top: 0; bottom: 0; right: 0; border-left: 1px dashed var(--amber); background: repeating-linear-gradient(135deg, rgba(242,169,59,.4) 0 2px, transparent 2px 9px); display: grid; place-items: end center; padding-bottom: 14px; }
 .wk-pill { background: var(--bg); border: 1px solid var(--amber); color: var(--amber-text); border-radius: 12px; padding: 7px 12px; font-size: .8125rem; font-weight: 650; text-align: center; line-height: 1.25; max-width: 92%; text-wrap: balance; }
 .wk-pill small { display: block; font-size: .75rem; font-weight: 500; color: var(--fg-2); }
-.wk-dot { position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 3px var(--bg), 0 0 24px 4px rgba(255,159,10,.6); }
+.wk-dot { position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 0 3px var(--bg); }
 .wk-dot::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 2px solid var(--amber); animation: pulse 2.2s ease-out infinite; }
 @keyframes pulse { from { transform: scale(.5); opacity: .9; } to { transform: scale(1.9); opacity: 0; } }
 .wk-line { fill: none; stroke: var(--amber); stroke-width: 2.75; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
@@ -261,7 +261,7 @@ figcaption { margin-top: 16px; font-size: .9375rem; color: var(--fg-2); max-widt
 .steps-p button[aria-pressed="true"] { background: var(--fg); color: #0A0B0D; border-color: var(--fg); }
 .cue { display: none; align-items: center; gap: 10px; font-size: .875rem; color: var(--fg-2); margin-top: 8px; }
 .cue::before { content: ""; width: 1px; height: 28px; background: linear-gradient(var(--amber), transparent); }
-.runway-card { border-radius: 24px; padding: clamp(18px, 2.6vw, 36px); display: grid; gap: 22px; background: linear-gradient(180deg, rgba(24,27,33,.92), rgba(14,16,20,.92)); border: 1px solid var(--line-2); box-shadow: 0 60px 120px -70px rgba(255,159,10,.3), inset 0 1px 0 rgba(255,255,255,.07); min-width: 0; }
+.runway-card { border-radius: 24px; padding: clamp(18px, 2.6vw, 36px); display: grid; gap: 22px; background: linear-gradient(180deg, rgba(24,27,33,.92), rgba(14,16,20,.92)); border: 1px solid var(--line-2); box-shadow: 0 60px 120px -70px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.07); min-width: 0; }
 .rc-head { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; font-size: .9375rem; color: var(--fg-2); }
 .rc-fig { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; }
 .rc-fig b { font-size: clamp(3rem, 5vw + .5rem, 5rem); font-weight: 750; letter-spacing: -.045em; line-height: 1; color: var(--amber-text); }
@@ -274,7 +274,7 @@ figcaption { margin-top: 16px; font-size: .9375rem; color: var(--fg-2); max-widt
 .fill, .ghost, .rdry { position: absolute; top: 0; bottom: 0; }
 .fill { left: 0; background: var(--amber); }
 .ghost { background: var(--amber-dim); }
-.rdry { right: 0; background: repeating-linear-gradient(135deg, rgba(255,159,10,.55) 0 2px, transparent 2px 7px); }
+.rdry { right: 0; background: repeating-linear-gradient(135deg, rgba(242,169,59,.55) 0 2px, transparent 2px 7px); }
 .pastline { position: absolute; left: 0; height: 4px; top: 49px; background: var(--past); border-radius: 2px; }
 .mark { position: absolute; top: 22px; width: 3px; height: 32px; background: var(--fg); transform: translateX(-1.5px); border-radius: 1px; }
 .mark.run { background: var(--amber); }
@@ -318,7 +318,7 @@ input[type=range] { width: 100%; min-height: 44px; accent-color: var(--amber); b
 .bar-l { font-weight: 600; font-size: 1.0625rem; }
 .bar { position: relative; height: 34px; margin: 10px 0 22px; }
 .bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 8px; background: var(--p1); transition: width .9s var(--ease); }
-.bar .gain { background: repeating-linear-gradient(135deg, rgba(61,220,132,.35) 0 3px, rgba(61,220,132,.12) 3px 8px); border: 1.5px dashed var(--ok); transition: left .9s var(--ease), width .9s var(--ease), opacity .4s; }
+.bar .gain { background: repeating-linear-gradient(135deg, rgba(63,191,106,.35) 0 3px, rgba(63,191,106,.12) 3px 8px); border: 1.5px dashed var(--ok); transition: left .9s var(--ease), width .9s var(--ease), opacity .4s; }
 .back { color: var(--ok); font-size: clamp(1.75rem, 3vw + .5rem, 3rem); font-weight: 750; letter-spacing: -.03em; line-height: 1.1; min-height: 1.2em; transition: opacity .4s; }
 .back.off { opacity: 0; }
 .ex-note { color: var(--fg-2); font-size: .9375rem; max-width: 52em; }
@@ -329,9 +329,9 @@ input[type=range] { width: 100%; min-height: 44px; accent-color: var(--amber); b
 
 .priv-claim { font-size: clamp(1.5rem, 2.6vw + .6rem, 2.75rem); line-height: 1.18; letter-spacing: -.03em; font-weight: 700; max-width: 26em; text-wrap: balance; }
 .priv-claim em { font-style: normal; color: var(--ok); }
-.diagram { margin-top: clamp(32px, 4vw, 56px); border: 1px solid var(--line-2); border-radius: 24px; padding: clamp(18px, 3vw, 40px); background: radial-gradient(800px circle at 20% 0%, rgba(61,220,132,.07), transparent 60%), var(--surface); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: clamp(20px, 4vw, 48px); align-items: stretch; }
+.diagram { margin-top: clamp(32px, 4vw, 56px); border: 1px solid var(--line-2); border-radius: 24px; padding: clamp(18px, 3vw, 40px); background: radial-gradient(800px circle at 20% 0%, rgba(63,191,106,.07), transparent 60%), var(--surface); display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: clamp(20px, 4vw, 48px); align-items: stretch; }
 @media (max-width: 900px) { .diagram { grid-template-columns: minmax(0, 1fr); } }
-.box { border: 1px dashed rgba(61,220,132,.55); border-radius: 18px; padding: clamp(24px, 2.4vw, 32px) clamp(16px, 2.4vw, 28px) clamp(16px, 2.4vw, 28px); display: grid; gap: 18px; position: relative; align-content: center; }
+.box { border: 1px dashed rgba(63,191,106,.55); border-radius: 18px; padding: clamp(24px, 2.4vw, 32px) clamp(16px, 2.4vw, 28px) clamp(16px, 2.4vw, 28px); display: grid; gap: 18px; position: relative; align-content: center; }
 .box > .bt { position: absolute; top: -13px; left: 18px; background: var(--surface); padding: 0 10px; color: var(--ok); font-size: .875rem; font-weight: 650; }
 .flowrow { display: grid; grid-template-columns: minmax(0, 1fr) 40px minmax(0, 1fr); gap: 8px; align-items: center; }
 @media (max-width: 560px) { .flowrow { grid-template-columns: minmax(0, 1fr); } .flowrow .arr { transform: rotate(90deg); justify-self: center; } }
@@ -356,7 +356,7 @@ input[type=range] { width: 100%; min-height: 44px; accent-color: var(--amber); b
 .verify { margin-top: 24px; padding: 28px; border-radius: 20px; border: 1px solid var(--line); display: grid; gap: 10px; }
 .verify p { color: var(--fg-2); max-width: 62em; }
 
-.film { position: relative; display: block; width: 100%; padding: 0; border: 1px solid var(--line-2); border-radius: 24px; overflow: hidden; background: #000; cursor: pointer; box-shadow: 0 80px 160px -60px rgba(255,159,10,.3); }
+.film { position: relative; display: block; width: 100%; padding: 0; border: 1px solid var(--line-2); border-radius: 24px; overflow: hidden; background: #000; cursor: pointer; box-shadow: 0 80px 160px -60px rgba(242,169,59,.3); }
 .film img { width: 100%; transition: transform .8s var(--ease), filter .4s; filter: brightness(.82); }
 .film:hover img { transform: scale(1.025); filter: brightness(1); }
 .film .play { position: absolute; inset: 0; display: grid; place-items: center; }
@@ -397,7 +397,7 @@ dialog.zoom::backdrop { background: rgba(0,0,0,.82); backdrop-filter: blur(8px);
 .faq details p { padding-bottom: 22px; color: var(--fg-2); max-width: 44em; }
 
 .closing { position: relative; overflow: hidden; isolation: isolate; text-align: center; padding-block: clamp(96px, 14vw, 220px); border-top: 1px solid var(--line); }
-.closing .aurora::before { left: 50%; top: -10%; margin-left: -45vw; animation: none; background: radial-gradient(closest-side, rgba(255,159,10,.26), transparent); }
+.closing .aurora::before { left: 50%; top: -10%; margin-left: -45vw; animation: none; background: radial-gradient(closest-side, rgba(242,169,59,.26), transparent); }
 .closing .aurora::after { display: none; }
 .closing h2 { font-size: clamp(2.5rem, 6.4vw + .4rem, 6.5rem); max-width: 13ch; margin-inline: auto; }
 .closing .lede { margin: 24px auto 40px; }
@@ -522,7 +522,7 @@ html.m .grow .wk-dot, html.m .grow .wk-dry, html.m .grow .wk-pill { animation: f
               <span class="cap">100% of the limit</span>
               <div id="wk-vls"></div>
               <div class="wk-dry" id="wk-dry"><div class="wk-pill num">about 33 hours without Claude<small>Resets Sun 2:00 PM</small></div></div>
-              <svg class="wk-svg" viewBox="0 0 1000 100" preserveAspectRatio="none"><defs><linearGradient id="wkg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9F0A" stop-opacity=".35"/><stop offset="1" stop-color="#FF9F0A" stop-opacity="0"/></linearGradient></defs><path class="wk-fill" id="wk-fill" fill="url(#wkg)"/><path class="wk-line" id="wk-line" pathLength="1"/><path class="wk-proj" id="wk-proj"/></svg>
+              <svg class="wk-svg" viewBox="0 0 1000 100" preserveAspectRatio="none"><defs><linearGradient id="wkg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0efec" stop-opacity=".10"/><stop offset="1" stop-color="#f0efec" stop-opacity=".10"/></linearGradient></defs><path class="wk-fill" id="wk-fill" fill="url(#wkg)"/><path class="wk-line" id="wk-line" pathLength="1"/><path class="wk-proj" id="wk-proj"/></svg>
               <i class="wk-now" id="wk-now"></i><i class="wk-dot" id="wk-dot"></i>
             </div>
             <div class="bars" id="bars" role="group" aria-label="Days of the week"></div>
@@ -594,7 +594,7 @@ html.m .grow .wk-dot, html.m .grow .wk-dry, html.m .grow .wk-pill { animation: f
   </div>
   <div class="wide" style="margin-top: clamp(48px, 7vw, 112px)">
     <figure class="scene rv zf">
-      <div class="shot"><img src="img/week-v6.webp" srcset="img/week-v6-800.webp 800w, img/week-v6-1600.webp 1600w, img/week-v6.webp 3765w" sizes="(min-width: 1900px) 1680px, (max-width: 600px) calc(100vw - 32px), (max-width: 1408px) calc(100vw - 48px), 1360px" data-full="img/week-v6.webp" width="2400" height="893" loading="lazy" alt="Home’s week drawing in the real pane. 82% of your weekly limit, past your alert; at this pace it runs out Saturday at 5:21 AM, about 33 hours before it resets. Each day from Sunday to today is a bar stacked by project, a solid orange line climbs to Now, a dashed line continues to a pulsing run-out point, and a hatched stretch to the reset reads about 33 hours without Claude. The weekly Opus limit sits below at 38%."></div>
+      <div class="shot"><img src="img/week-v7.webp" srcset="img/week-v7-800.webp 800w, img/week-v7-1600.webp 1600w, img/week-v7.webp 3765w" sizes="(min-width: 1900px) 1680px, (max-width: 600px) calc(100vw - 32px), (max-width: 1408px) calc(100vw - 48px), 1360px" data-full="img/week-v7.webp" width="3765" height="1638" loading="lazy" alt="Home’s week drawing in the real pane. 82% of your weekly limit, past your alert; at this pace it runs out Saturday at 5:21 AM, about 33 hours before it resets. Each day from Sunday to today is a bar stacked by project, a solid orange line climbs to Now, a dashed line continues to a pulsing run-out point, and a hatched stretch to the reset reads about 33 hours without Claude. The weekly Opus limit sits below at 38%."></div>
       <figcaption>The real pane, drawn from sample data. One drawing carries the weekly figure, the forecast and the stretch you would spend without Claude.</figcaption>
       <button class="zoom-b" type="button" data-zoom aria-label="Enlarge the week drawing"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3h5v5M8 17H3v-5M17 3l-5.5 5.5M3 17l5.5-5.5"/></svg><span>Enlarge</span></button>
     </figure>
@@ -618,12 +618,12 @@ html.m .grow .wk-dot, html.m .grow .wk-dry, html.m .grow .wk-pill { animation: f
     </div>
     <div class="split flip top">
       <figure class="scene rv zf">
-        <div class="shot"><img src="img/needs-v6.webp" srcset="img/needs-v6-800.webp 800w, img/needs-v6-1600.webp 1600w, img/needs-v6.webp 2145w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), 56vw" data-full="img/needs-v6.webp" width="1800" height="1589" loading="lazy" alt="The Needs you section. The lead card, for Release, is on top. Four more are shown, with 4 more behind Show 4 more: Notes sync asked which database to use; Checkout redesign waits for an answer to ‘Ship the new checkout to staging?’ with Ship it, Hold off and Reply buttons; Ledger import is ready to carry on; Add coupon codes has a check failing."></div>
+        <div class="shot"><img src="img/needs-v7.webp" srcset="img/needs-v7-800.webp 800w, img/needs-v7-1600.webp 1600w, img/needs-v7.webp 2145w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), 56vw" data-full="img/needs-v7.webp" width="2145" height="2634" loading="lazy" alt="The Needs you section. The lead card, for Release, is on top. Four more are shown, with 4 more behind Show 4 more: Notes sync asked which database to use; Checkout redesign waits for an answer to ‘Ship the new checkout to staging?’ with Ship it, Hold off and Reply buttons; Ledger import is ready to carry on; Add coupon codes has a check failing."></div>
         <figcaption>Four more waiting. Ship it and Hold off answer Checkout redesign without switching to it. Sample data.</figcaption>
       <button class="zoom-b" type="button" data-zoom aria-label="Enlarge the Needs you list"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3h5v5M8 17H3v-5M17 3l-5.5 5.5M3 17l5.5-5.5"/></svg><span>Enlarge</span></button>
     </figure>
       <figure class="rv zf" style="--d:.1s">
-        <div class="shot"><img src="img/now-v6.webp" srcset="img/now-v6-800.webp 800w, img/now-v6-1600.webp 1600w, img/now-v6.webp 2067w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), 38vw" data-full="img/now-v6.webp" width="1700" height="501" loading="lazy" alt="The lead card: Needs your permission. Release, in api, just now, wants to run npm publish. Switch to that chat to allow or deny it."></div>
+        <div class="shot"><img src="img/now-v7.webp" srcset="img/now-v7-800.webp 800w, img/now-v7-1600.webp 1600w, img/now-v7.webp 2109w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), 38vw" data-full="img/now-v7.webp" width="2109" height="774" loading="lazy" alt="The lead card: Needs your permission. Release, in api, just now, wants to run npm publish. Switch to that chat to allow or deny it."></div>
         <figcaption>The lead card. A permission prompt can’t be answered from here, so it says where to go.</figcaption>
       <button class="zoom-b" type="button" data-zoom aria-label="Enlarge the lead card"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3h5v5M8 17H3v-5M17 3l-5.5 5.5M3 17l5.5-5.5"/></svg><span>Enlarge</span></button>
     </figure>
@@ -640,7 +640,7 @@ html.m .grow .wk-dot, html.m .grow .wk-dry, html.m .grow .wk-pill { animation: f
       <p class="lede rv" style="--d:.1s">You do not have to open anything. The headline and its cost sit on one line in every chat, then context, the weekly limit, a model’s own weekly limit and what is running, each as a small runway whose ghost shows where your pace lands. A limit turns amber when it runs low and red when it is nearly gone.</p>
     </div>
     <figure class="scene rv zf">
-      <div class="shot"><img src="img/band-v6.webp" srcset="img/band-v6-800.webp 800w, img/band-v6-1600.webp 1600w, img/band-v6.webp 2301w" sizes="(min-width: 1900px) 1680px, (max-width: 600px) calc(100vw - 32px), (max-width: 1408px) calc(100vw - 48px), 1360px" data-full="img/band-v6.webp" width="2300" height="210" loading="lazy" alt="The line above the prompt. The headline reads: Weekly limit on pace to run out about 33 hours early, 9 things are waiting for you, with a See what’s waiting button. Below it, context at 85%, the weekly limit at 82% and the weekly Opus limit at 38%, then a running workflow, review-changes, at 0 of 2."></div>
+      <div class="shot"><img src="img/band-v7.webp" srcset="img/band-v7-800.webp 800w, img/band-v7-1600.webp 1600w, img/band-v7.webp 2301w" sizes="(min-width: 1900px) 1680px, (max-width: 600px) calc(100vw - 32px), (max-width: 1408px) calc(100vw - 48px), 1360px" data-full="img/band-v7.webp" width="2301" height="324" loading="lazy" alt="The line above the prompt. The headline reads: Weekly limit on pace to run out about 33 hours early, 9 things are waiting for you, with a See what’s waiting button. Below it, context at 85%, the weekly limit at 82% and the weekly Opus limit at 38%, then a running workflow, review-changes, at 0 of 2."></div>
       <figcaption>The line above the prompt, from sample data.</figcaption>
       <button class="zoom-b" type="button" data-zoom aria-label="Enlarge the line above the prompt"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3h5v5M8 17H3v-5M17 3l-5.5 5.5M3 17l5.5-5.5"/></svg><span>Enlarge</span></button>
     </figure>
@@ -674,17 +674,17 @@ html.m .grow .wk-dot, html.m .grow .wk-dry, html.m .grow .wk-pill { animation: f
     </div>
     <div class="proofs">
       <figure class="scene rv wfull zf">
-        <div class="shot"><img src="img/workflows-v6.webp" srcset="img/workflows-v6-800.webp 800w, img/workflows-v6-1600.webp 1600w, img/workflows-v6.webp 2542w" sizes="(min-width: 1900px) 1680px, (max-width: 600px) calc(100vw - 32px), (max-width: 1408px) calc(100vw - 48px), 1360px" data-full="img/workflows-v6.webp" width="2200" height="962" loading="lazy" alt="The Workflows tab. One workflow is running: review-changes, 0 of 2 agents done, with its stages Review and Verify, a note that Verify fans out with no cheaper model named, each agent with its model, and controls for agents at once, model for new agents, and a run budget. Beside it, the costliest runs and how workflows work."></div>
+        <div class="shot"><img src="img/workflows-v7.webp" srcset="img/workflows-v7-800.webp 800w, img/workflows-v7.webp 1472w" sizes="(min-width: 1900px) 1680px, (max-width: 600px) calc(100vw - 32px), (max-width: 1408px) calc(100vw - 48px), 1360px" data-full="img/workflows-v7.webp" width="1472" height="1156" loading="lazy" alt="The Workflows tab. One workflow is running: review-changes, 0 of 2 agents done, with its stages Review and Verify, a note that Verify fans out with no cheaper model named, each agent with its model, and controls for agents at once, model for new agents, and a run budget. Beside it, the costliest runs and how workflows work."></div>
         <figcaption>The Workflows tab, mid-run: each agent, its model, and the controls beside it. Pause new agents, cap agents at once, change the model for new agents, or stop. Finished work is kept.</figcaption>
       <button class="zoom-b" type="button" data-zoom aria-label="Enlarge the Workflows tab"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3h5v5M8 17H3v-5M17 3l-5.5 5.5M3 17l5.5-5.5"/></svg><span>Enlarge</span></button>
     </figure>
       <figure class="scene rv zf">
-        <div class="shot"><img src="img/workflows-savings-v6.webp" srcset="img/workflows-savings-v6-800.webp 800w, img/workflows-savings-v6.webp 1430w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), 46vw" data-full="img/workflows-savings-v6.webp" width="1420" height="648" loading="lazy" alt="Ways to spend less. As run: 2.9 weeks’ worth. With the ideas applied: about 1.8 weeks’ worth, drawn as a shorter bar with a dashed green block. A green label reads about 1.1 weeks’ worth back. One idea: run checking stages on Sonnet."></div>
+        <div class="shot"><img src="img/workflows-savings-v7.webp" srcset="img/workflows-savings-v7-800.webp 800w, img/workflows-savings-v7.webp 1000w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), 46vw" data-full="img/workflows-savings-v7.webp" width="1000" height="950" loading="lazy" alt="Ways to spend less. As run: 2.9 weeks’ worth. With the ideas applied: about 1.8 weeks’ worth, drawn as a shorter bar with a dashed green block. A green label reads about 1.1 weeks’ worth back. One idea: run checking stages on Sonnet."></div>
         <figcaption>Each idea says what it would have saved on your last 30 days of runs. Make it a rule… shows the line it would add, and writes it only when you press Save change.</figcaption>
       <button class="zoom-b" type="button" data-zoom aria-label="Enlarge the ways to spend less"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3h5v5M8 17H3v-5M17 3l-5.5 5.5M3 17l5.5-5.5"/></svg><span>Enlarge</span></button>
     </figure>
       <figure class="scene rv zf" style="--d:.1s">
-        <div class="shot"><img src="img/standout-v6.webp" srcset="img/standout-v6-800.webp 800w, img/standout-v6-1600.webp 1600w, img/standout-v6.webp 2145w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), 46vw" data-full="img/standout-v6.webp" width="1800" height="856" loading="lazy" alt="What stands out. Opus 5.5 did 98% of this week’s work. At this pace the week ends at about 124%; if half of that ran on Sonnet, about 114%, about 10 points back. storefront did 60% of this week’s work."></div>
+        <div class="shot"><img src="img/standout-v7.webp" srcset="img/standout-v7-800.webp 800w, img/standout-v7-1600.webp 1600w, img/standout-v7.webp 2145w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), 46vw" data-full="img/standout-v7.webp" width="2145" height="1101" loading="lazy" alt="What stands out. Opus 5.5 did 98% of this week’s work. At this pace the week ends at about 124%; if half of that ran on Sonnet, about 114%, about 10 points back. storefront did 60% of this week’s work."></div>
         <figcaption>On Home, What stands out draws the week as run against the week with the idea applied, before you change anything.</figcaption>
       <button class="zoom-b" type="button" data-zoom aria-label="Enlarge What stands out"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3h5v5M8 17H3v-5M17 3l-5.5 5.5M3 17l5.5-5.5"/></svg><span>Enlarge</span></button>
     </figure>
@@ -707,13 +707,13 @@ html.m .grow .wk-dot, html.m .grow .wk-dry, html.m .grow .wk-pill { animation: f
         </ul>
       </div>
       <figure class="scene rv zf">
-        <div class="shot"><img src="img/skills-v6.webp" srcset="img/skills-v6-800.webp 800w, img/skills-v6-1600.webp 1600w, img/skills-v6.webp 2542w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), 56vw" data-full="img/skills-v6.webp" width="2200" height="927" loading="lazy" alt="The Skills tab. Claude sees only the name of one skill. The listing takes 1.9k of its 2k-token room on every request, 95% of the listing’s room. Three ways to make room: make 3 skills you never run manual-only, turn off plugins you don’t use, and give the listing more room."></div>
+        <div class="shot"><img src="img/skills-v7.webp" srcset="img/skills-v7-800.webp 800w, img/skills-v7-1600.webp 1600w, img/skills-v7.webp 2542w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), 56vw" data-full="img/skills-v7.webp" width="2542" height="1434" loading="lazy" alt="The Skills tab. Claude sees only the name of one skill. The listing takes 1.9k of its 2k-token room on every request, 95% of the listing’s room. Three ways to make room: make 3 skills you never run manual-only, turn off plugins you don’t use, and give the listing more room."></div>
         <figcaption>The listing at 95% of its room, with three ways to make room. Sample data.</figcaption>
       <button class="zoom-b" type="button" data-zoom aria-label="Enlarge the Skills tab"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3h5v5M8 17H3v-5M17 3l-5.5 5.5M3 17l5.5-5.5"/></svg><span>Enlarge</span></button>
     </figure>
     </div>
     <figure class="scene rv zf">
-      <div class="shot"><img src="img/fix-v6.webp" srcset="img/fix-v6-800.webp 800w, img/fix-v6-1600.webp 1600w, img/fix-v6.webp 3765w" sizes="(min-width: 1900px) 1680px, (max-width: 600px) calc(100vw - 32px), (max-width: 1408px) calc(100vw - 48px), 1360px" data-full="img/fix-v6.webp" width="2400" height="417" loading="lazy" alt="A new description for /notes, in ~/.claude/skills/notes/SKILL.md. Now: no description. After: Keep running notes for a project: decisions, todos and links. Use when the user says note this, add a note or what did we decide. Its instructions stay as they are. Buttons: Save change and Cancel."></div>
+      <div class="shot"><img src="img/fix-v7.webp" srcset="img/fix-v7-800.webp 800w, img/fix-v7-1600.webp 1600w, img/fix-v7.webp 3765w" sizes="(min-width: 1900px) 1680px, (max-width: 600px) calc(100vw - 32px), (max-width: 1408px) calc(100vw - 48px), 1360px" data-full="img/fix-v7.webp" width="3765" height="825" loading="lazy" alt="A new description for /notes, in ~/.claude/skills/notes/SKILL.md. Now: no description. After: Keep running notes for a project: decisions, todos and links. Use when the user says note this, add a note or what did we decide. Its instructions stay as they are. Buttons: Save change and Cancel."></div>
       <figcaption>Fix description… has the helper model write a new description, shows it beside the old one, and saves it to the skill’s front matter when you press Save change. Cancel leaves the file alone.</figcaption>
       <button class="zoom-b" type="button" data-zoom aria-label="Enlarge the skill fix"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3h5v5M8 17H3v-5M17 3l-5.5 5.5M3 17l5.5-5.5"/></svg><span>Enlarge</span></button>
     </figure>
@@ -737,7 +737,7 @@ html.m .grow .wk-dot, html.m .grow .wk-dry, html.m .grow .wk-pill { animation: f
     <figure class="scene rv zf" style="--d:.1s">
       <div class="shot win">
         <div class="tb" aria-hidden="true"><i></i><i></i><i></i><span>ToBeBestMe</span></div>
-        <img src="img/pane-v6.webp" srcset="img/pane-v6-800.webp 800w, img/pane-v6-1600.webp 1600w, img/pane-v6.webp 2542w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), 56vw" data-full="img/pane-v6.webp" width="1700" height="2400" loading="lazy" alt="The ToBeBestMe Home pane. At the top, 4 chats are waiting and the weekly limit is at 82%, drawn as one week with each day stacked by project and a dashed line to the run-out on Saturday at 5:21 AM. Below are the lead card for the chat that needs permission, the other waiting chats, a running workflow, savings drawn as bars, projects by share of the limit, and open chats.">
+        <img src="img/pane-v7.webp" srcset="img/pane-v7-800.webp 800w, img/pane-v7-1600.webp 1600w, img/pane-v7.webp 2542w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 900px) calc(100vw - 48px), 56vw" data-full="img/pane-v7.webp" width="2542" height="4538" loading="lazy" alt="The ToBeBestMe Home pane. At the top, 4 chats are waiting and the weekly limit is at 82%, drawn as one week with each day stacked by project and a dashed line to the run-out on Saturday at 5:21 AM. Below are the lead card for the chat that needs permission, the other waiting chats, a running workflow, savings drawn as bars, projects by share of the limit, and open chats.">
       </div>
       <figcaption>The real Home pane. Sample data.</figcaption>
       <button class="zoom-b" type="button" data-zoom aria-label="Enlarge the Home pane"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3h5v5M8 17H3v-5M17 3l-5.5 5.5M3 17l5.5-5.5"/></svg><span>Enlarge</span></button>
